@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Marcel Deluca – Jag bygger appar för webb och mobil med React och Java.">
+  <style>
+    text { font-family: 'Google Sans Flex','Google Sans','Helvetica Neue',Helvetica,Arial,sans-serif; }
+    .mono { font-family: 'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+    .ink { fill: #edece6; } .mut { fill: #a3a195; } .acc { fill: #ff8552; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    .step { opacity: 0; animation: in .5s ease-out forwards; }
+    @keyframes in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+    .pulse, .live { transform-box: fill-box; transform-origin: center; animation: pulse 2.4s ease-out 2.6s infinite; }
+    .live { animation-delay: 0s; }
+    @keyframes pulse { 0% { opacity: .7; transform: scale(1); } 70%,100% { opacity: 0; transform: scale(2.4); } }
+  </style>
+  <rect width="1200" height="440" rx="28" fill="#141310"/>
+  <rect x=".5" y=".5" width="1199" height="439" rx="27.5" fill="none" stroke="rgba(237,236,230,0.12)"/>
+
+  <!-- Vänster: samma budskap som startsidan -->
+  <svg x="56" y="52" width="22" height="22" viewBox="0 0 20 20">
+  <rect x="2" y="9" width="6" height="2.6" rx="1.3" fill="#e2401a" transform="rotate(-62 5 10.3)"/>
+  <rect x="7" y="3.4" width="6" height="2.6" rx="1.3" fill="#8a4fe0" transform="rotate(-8 10 4.7)"/>
+  <rect x="12" y="9" width="6" height="2.6" rx="1.3" fill="#2f6bf6" transform="rotate(62 15 10.3)"/></svg>
+  <text x="86" y="69" class="ink" font-size="16" font-weight="500">Marcel Deluca</text>
+
+  <rect x="56" y="112" width="198" height="30" rx="15" fill="none" stroke="rgba(237,236,230,0.24)"/>
+  <circle cx="75" cy="127" r="4" fill="#4cc27f"/>
+  <circle class="live" cx="75" cy="127" r="4" fill="none" stroke="#4cc27f" stroke-width="1.5"/>
+  <text x="88" y="132" class="ink" font-size="14">Öppen för jobb · Växjö</text>
+
+  <g class="ink" font-size="48" font-weight="450" letter-spacing="-1.6">
+    <text x="54" y="214">Jag bygger appar</text>
+    <text x="54" y="270">för webb och mobil</text>
+    <text x="54" y="326">med React och Java.</text>
+  </g>
+  <text x="56" y="378" class="mut" font-size="17">Jag söker en fast anställning där jag får växa i ett team.</text>
+
+  <!-- Höger: kortet "Så jobbar jag" -->
+  <rect x="716" y="56" width="428" height="328" rx="20" fill="#1b1a16" stroke="rgba(237,236,230,0.12)"/>
+  <text x="740" y="94" class="ink" font-size="17" font-weight="500">Så jobbar jag</text>
+  <text x="740" y="116" class="mut" font-size="13">Varje ändring planeras och testas innan den publiceras.</text>
+  <line x1="750" y1="160" x2="750" y2="354" stroke="rgba(237,236,230,0.24)" stroke-width="1.5"/>
+  <g class="step" style="animation-delay:0.3s">
+      <circle cx="750" cy="164" r="4" fill="#141310" stroke="#5d5b52" stroke-width="1.5"/>
+      <text x="770" y="168" class="mono mut" font-size="11.5" letter-spacing="0.8">UPPGIFT</text>
+      <text x="868" y="168" class="ink" font-size="13.5">Ledighetsansökningar i klubbappen</text>
+    </g><g class="step" style="animation-delay:0.6499999999999999s">
+      <circle cx="750" cy="202" r="4" fill="#141310" stroke="#5d5b52" stroke-width="1.5"/>
+      <text x="770" y="206" class="mono mut" font-size="11.5" letter-spacing="0.8">GREN</text>
+      <rect x="868" y="189" width="214" height="24" rx="6" fill="#26251f"/>
+           <text x="878" y="206" class="mono ink" font-size="12">task/210-leave-requests-api</text>
+    </g><g class="step" style="animation-delay:1s">
+      <circle cx="750" cy="240" r="4" fill="#141310" stroke="#5d5b52" stroke-width="1.5"/>
+      <text x="770" y="244" class="mono mut" font-size="11.5" letter-spacing="0.8">KOD</text>
+      <text x="868" y="244" class="mono mut" font-size="12">[#210] Add access tests</text>
+    </g><g class="step" style="animation-delay:1.3499999999999999s">
+      <circle cx="750" cy="278" r="4" fill="#141310" stroke="#5d5b52" stroke-width="1.5"/>
+      <text x="770" y="282" class="mono mut" font-size="11.5" letter-spacing="0.8">TESTER</text>
+      <rect x="868" y="265" width="88" height="24" rx="6" fill="rgba(76,194,127,0.14)"/>
+           <text x="878" y="282" font-size="13" fill="#4cc27f">✓ Godkända</text>
+    </g><g class="step" style="animation-delay:1.7s">
+      <circle cx="750" cy="316" r="4" fill="#141310" stroke="#5d5b52" stroke-width="1.5"/>
+      <text x="770" y="320" class="mono mut" font-size="11.5" letter-spacing="0.8">PULL REQUEST</text>
+      <text x="868" y="320" class="ink" font-size="13.5">#226 sammanfogad med master</text>
+    </g><g class="step" style="animation-delay:2.05s">
+      <circle cx="750" cy="354" r="7" fill="#4cc27f"/>
+         <path d="M747 354 l2 2 l4 -4" stroke="#141310" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+         <circle class="pulse" cx="750" cy="354" r="7" fill="none" stroke="#4cc27f" stroke-width="1.5"/>
+      <text x="770" y="358" class="mono mut" font-size="11.5" letter-spacing="0.8">PUBLICERAD</text>
+      <text x="868" y="358" class="ink" font-size="13.5">Render driftsätter API:et</text>
+    </g>
+</svg>
