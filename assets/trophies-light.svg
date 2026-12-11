@@ -20,8 +20,8 @@
       <text x="110" y="172" text-anchor="middle" class="mono" font-size="15" font-weight="600" fill="#c63c00">AAA</text>
       <text x="110" y="192" text-anchor="middle" class="ink" font-size="13.5">Commits</text>
       <rect x="62" y="204" width="96" height="4" rx="2" fill="#e6e4dc"/>
-      <rect x="62" y="204" width="72.624" height="4" rx="2" fill="#c63c00"/>
-      <title>Commits: 1,513 (next S: 2,000)</title></g><g class="rise" style="animation-delay:0.07s">
+      <rect x="62" y="204" width="72.72" height="4" rx="2" fill="#c63c00"/>
+      <title>Commits: 1,515 (next S: 2,000)</title></g><g class="rise" style="animation-delay:0.07s">
       <rect x="186" y="84" width="128" height="140" rx="16" fill="#f7f6f2" stroke="rgba(32,31,26,0.11)"/>
       <path d="M232 104 h36 v12 a18 18 0 0 1 -36 0 z" fill="#c63c00"/>
       <path d="M232 108 h-8 a8 8 0 0 0 8 12 M268 108 h8 a8 8 0 0 1 -8 12" fill="none" stroke="#c63c00" stroke-width="3"/>
@@ -30,8 +30,8 @@
       <text x="250" y="172" text-anchor="middle" class="mono" font-size="15" font-weight="600" fill="#c63c00">AAA</text>
       <text x="250" y="192" text-anchor="middle" class="ink" font-size="13.5">Contributions</text>
       <rect x="202" y="204" width="96" height="4" rx="2" fill="#e6e4dc"/>
-      <rect x="202" y="204" width="85.632" height="4" rx="2" fill="#c63c00"/>
-      <title>Contributions: 2,676 (next S: 3,000)</title></g><g class="rise" style="animation-delay:0.14s">
+      <rect x="202" y="204" width="85.696" height="4" rx="2" fill="#c63c00"/>
+      <title>Contributions: 2,678 (next S: 3,000)</title></g><g class="rise" style="animation-delay:0.14s">
       <rect x="326" y="84" width="128" height="140" rx="16" fill="#f7f6f2" stroke="rgba(32,31,26,0.11)"/>
       <path d="M372 104 h36 v12 a18 18 0 0 1 -36 0 z" fill="#201f1a"/>
       <path d="M372 108 h-8 a8 8 0 0 0 8 12 M408 108 h8 a8 8 0 0 1 -8 12" fill="none" stroke="#201f1a" stroke-width="3"/>
@@ -60,8 +60,8 @@
       <text x="670" y="172" text-anchor="middle" class="mono" font-size="15" font-weight="600" fill="#c63c00">AAA</text>
       <text x="670" y="192" text-anchor="middle" class="ink" font-size="13.5">Pull requests</text>
       <rect x="622" y="204" width="96" height="4" rx="2" fill="#e6e4dc"/>
-      <rect x="622" y="204" width="95.03999999999999" height="4" rx="2" fill="#c63c00"/>
-      <title>Pull requests: 495 (next S: 500)</title></g><g class="rise" style="animation-delay:0.35000000000000003s">
+      <rect x="622" y="204" width="94.848" height="4" rx="2" fill="#c63c00"/>
+      <title>Pull requests: 494 (next S: 500)</title></g><g class="rise" style="animation-delay:0.35000000000000003s">
       <rect x="746" y="84" width="128" height="140" rx="16" fill="#f7f6f2" stroke="rgba(32,31,26,0.11)"/>
       <path d="M792 104 h36 v12 a18 18 0 0 1 -36 0 z" fill="#c63c00"/>
       <path d="M792 108 h-8 a8 8 0 0 0 8 12 M828 108 h8 a8 8 0 0 1 -8 12" fill="none" stroke="#c63c00" stroke-width="3"/>
@@ -71,7 +71,7 @@
       <text x="810" y="192" text-anchor="middle" class="ink" font-size="13.5">Issues</text>
       <rect x="762" y="204" width="96" height="4" rx="2" fill="#e6e4dc"/>
       <rect x="762" y="204" width="96" height="4" rx="2" fill="#c63c00"/>
-      <title>Issues: 649 (max rank)</title></g><g class="rise" style="animation-delay:0.42000000000000004s">
+      <title>Issues: 648 (max rank)</title></g><g class="rise" style="animation-delay:0.42000000000000004s">
       <rect x="886" y="84" width="128" height="140" rx="16" fill="#f7f6f2" stroke="rgba(32,31,26,0.11)"/>
       <path d="M932 104 h36 v12 a18 18 0 0 1 -36 0 z" fill="#6a685e"/>
       <path d="M932 108 h-8 a8 8 0 0 0 8 12 M968 108 h8 a8 8 0 0 1 -8 12" fill="none" stroke="#6a685e" stroke-width="3"/>
