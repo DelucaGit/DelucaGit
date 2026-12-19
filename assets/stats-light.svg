@@ -12,16 +12,16 @@
     <text x="48" y="62" class="ink" font-size="24" font-weight="500">GitHub stats</text>
     <g class="rise" style="animation-delay:0s">
       <text x="48" y="112" class="mut" font-size="16">Contributions this year</text>
-      <text x="500" y="112" text-anchor="end" class="mono ink" font-size="17">2,688</text>
+      <text x="500" y="112" text-anchor="end" class="mono ink" font-size="17">2,697</text>
       <line x1="48" y1="124" x2="500" y2="124" stroke="rgba(32,31,26,0.11)"/></g><g class="rise" style="animation-delay:0.08s">
       <text x="48" y="146" class="mut" font-size="16">Commits this year</text>
-      <text x="500" y="146" text-anchor="end" class="mono ink" font-size="17">1,522</text>
+      <text x="500" y="146" text-anchor="end" class="mono ink" font-size="17">1,526</text>
       <line x1="48" y1="158" x2="500" y2="158" stroke="rgba(32,31,26,0.11)"/></g><g class="rise" style="animation-delay:0.16s">
       <text x="48" y="180" class="mut" font-size="16">Pull requests</text>
-      <text x="500" y="180" text-anchor="end" class="mono ink" font-size="17">496</text>
+      <text x="500" y="180" text-anchor="end" class="mono ink" font-size="17">497</text>
       <line x1="48" y1="192" x2="500" y2="192" stroke="rgba(32,31,26,0.11)"/></g><g class="rise" style="animation-delay:0.24s">
       <text x="48" y="214" class="mut" font-size="16">Issues</text>
-      <text x="500" y="214" text-anchor="end" class="mono ink" font-size="17">649</text>
+      <text x="500" y="214" text-anchor="end" class="mono ink" font-size="17">653</text>
       <line x1="48" y1="226" x2="500" y2="226" stroke="rgba(32,31,26,0.11)"/></g><g class="rise" style="animation-delay:0.32s">
       <text x="48" y="248" class="mut" font-size="16">Public repositories</text>
       <text x="500" y="248" text-anchor="end" class="mono ink" font-size="17">16</text>
@@ -33,14 +33,14 @@
     <text x="600" y="62" class="ink" font-size="24" font-weight="500">Most used languages</text>
     <clipPath id="bar"><rect x="600" y="96" width="552" height="12" rx="6"/></clipPath>
     <rect x="600" y="96" width="552" height="12" rx="6" fill="#e6e4dc"/>
-    <g clip-path="url(#bar)"><rect x="600" y="96" width="299.87733856863775" height="12" fill="#3178c6"/><rect x="901.8773385686377" y="96" width="156.1271061290883" height="12" fill="#b07219"/><rect x="1060.004444697726" y="96" width="46.70416316733813" height="12" fill="#f1e05a"/><rect x="1108.708607865064" y="96" width="21.21394869982732" height="12" fill="#663399"/><rect x="1131.9225565648917" y="96" width="15.54276838411969" height="12" fill="#e34c26"/><rect x="1149.4653249490111" y="96" width="0.08338402799646882" height="12" fill="#89e051"/></g>
+    <g clip-path="url(#bar)"><rect x="600" y="96" width="299.6854244125999" height="12" fill="#3178c6"/><rect x="901.6854244125999" y="96" width="156.37750513012577" height="12" fill="#b07219"/><rect x="1060.0629295427257" y="96" width="46.673200199352166" height="12" fill="#f1e05a"/><rect x="1108.7361297420778" y="96" width="21.19919076736986" height="12" fill="#663399"/><rect x="1131.9353205094476" y="96" width="15.531615822602586" height="12" fill="#e34c26"/><rect x="1149.4669363320504" y="96" width="0.08205954670439297" height="12" fill="#89e051"/></g>
     <g class="rise" style="animation-delay:0.2s">
       <circle cx="606" cy="155" r="6" fill="#3178c6"/>
       <text x="622" y="160" class="ink" font-size="16">TypeScript</text>
       <text x="862" y="160" text-anchor="end" class="mono mut" font-size="14">54.7%</text></g><g class="rise" style="animation-delay:0.28s">
       <circle cx="896" cy="155" r="6" fill="#b07219"/>
       <text x="912" y="160" class="ink" font-size="16">Java</text>
-      <text x="1152" y="160" text-anchor="end" class="mono mut" font-size="14">28.6%</text></g><g class="rise" style="animation-delay:0.36s">
+      <text x="1152" y="160" text-anchor="end" class="mono mut" font-size="14">28.7%</text></g><g class="rise" style="animation-delay:0.36s">
       <circle cx="606" cy="195" r="6" fill="#f1e05a"/>
       <text x="622" y="200" class="ink" font-size="16">JavaScript</text>
       <text x="862" y="200" text-anchor="end" class="mono mut" font-size="14">8.8%</text></g><g class="rise" style="animation-delay:0.44s">
